@@ -1,1 +1,2 @@
-console.log("srbikku");
+console.log("SRBIKKU");
+console.log("DJORMENDOZA");
